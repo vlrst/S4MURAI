@@ -19,7 +19,7 @@ from points import *
 
 from enterX.enterCool import *
 from enterX.enterBody import *
-
+from enterX.enterIntelligence import * 
 import time
 from colorama import Fore, Style, init
 init()
@@ -136,6 +136,8 @@ while True:
                 enterBody()
             case 1:
                 enterCool()
+            case 2:
+                enterIntelligence()
             case 6:
                 os.system('clear')
                 split_print_center("\n\n> DISCONNECT ")
